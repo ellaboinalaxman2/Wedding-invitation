@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-maroon: #6B0F24;
+  --color-deep-burgundy: #3D0614;
+  --color-velvet-wine: #25030C;
+  --color-antique-gold: #C89B3C;
+  --color-bright-gold: #E6C36A;
+  --color-pale-gold: #F4E3B2;
+  --color-cream-ivory: #FBF6EE;
+  --color-warm-ivory: #F4E9D8;
+  --color-soft-pink: #F7D9DC;
+  --color-blush-rose: #D98A95;
+
+  --font-display: "Cinzel Decorative", "Cinzel", Georgia, serif;
+  --font-heading: "Cinzel", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #25030C;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FBF6EE;
+    color: #3D0614;
+    overflow-x: hidden;
+  }
+}
+
+/* Shimmering antique gold text utility */
+.text-gold-gradient {
+  background: linear-gradient(
+    135deg,
+    #B88424 0%,
+    #F3D98B 35%,
+    #D4A43C 60%,
+    #FFF1B8 80%,
+    #B88424 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle traditional jaali / damask texture */
+.bg-royal-pattern {
+  background-color: #3D0614;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(200, 155, 60, 0.16) 0%, transparent 65%),
+    radial-gradient(circle at 50% 100%, rgba(107, 15, 36, 0.85) 0%, #25030C 80%);
+}
+
+.bg-ivory-silk {
+  background-color: #FBF6EE;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(247, 217, 220, 0.45) 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(200, 155, 60, 0.12) 0%, transparent 50%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #25030C;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #C89B3C, #8E651A);
+  border-radius: 9999px;
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 90s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slow-spin 110s linear infinite reverse;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
