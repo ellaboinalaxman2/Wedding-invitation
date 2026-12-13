@@ -8,7 +8,7 @@ const CEREMONY_HIGHLIGHTS = [
   {
     icon: Calendar,
     label: 'Auspicious Date',
-    value: 'Sunday, 13 December 2026',
+    value: 'Saturday, 19 December 2026',
   },
   {
     icon: Clock,

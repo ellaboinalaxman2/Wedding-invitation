@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { MandalaBackdrop, OrnamentalDivider } from './IndianMotifs'
 
-// Target: Sunday, 13 December 2026 at 10:30 AM IST (+05:30)
-const WEDDING_TARGET_MS = new Date('2026-12-13T10:30:00+05:30').getTime()
+// Target: Saturday, 19 December 2026 at 10:30 AM IST (+05:30)
+const WEDDING_TARGET_MS = new Date('2026-12-19T10:30:00+05:30').getTime()
 
 function computeTimeLeft() {
   const diff = WEDDING_TARGET_MS - Date.now()
@@ -102,7 +102,7 @@ export default function CountdownSection() {
         )}
 
         <p className="mt-7 font-serif italic text-base sm:text-lg text-[#F4E3B2]/85">
-          Sunday, 13 December 2026 • 10:30 AM IST
+          Saturday, 19 December 2026 • 10:30 AM IST
         </p>
       </div>
     </section>

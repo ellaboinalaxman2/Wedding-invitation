@@ -28,7 +28,7 @@ export default class ErrorBoundary extends React.Component {
               Ravinder ❤️ Sravanthi
             </h1>
             <p className="mt-3 font-serif italic text-lg text-[#F4E3B2]">
-              Sunday, 13 December 2026 • Muhurtham: 10:30 AM
+              Saturday, 19 December 2026 • Muhurtham: 10:30 AM
             </p>
             <p className="mt-2 text-sm text-[#F7D9DC]/90">
               S.L.N. Function Hall, Beside Kasthurba School, Jangaon Road, Palakurthy, Telangana.

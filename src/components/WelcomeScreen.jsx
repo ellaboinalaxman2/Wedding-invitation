@@ -105,7 +105,7 @@ export default function WelcomeScreen({ onOpen }) {
           transition={{ delay: 1.2 }}
           className="mt-3.5 text-xs text-[#F4E3B2]/75 tracking-wider"
         >
-          13 December 2026 • Palakurthy, Telangana
+          19 December 2026 • Palakurthy, Telangana
         </motion.p>
       </motion.div>
     </motion.div>

@@ -7,7 +7,7 @@ import { copyToClipboard } from '../utils/clipboard'
 const GOOGLE_CALENDAR_URL =
   'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' +
   encodeURIComponent('Ravinder ❤️ Sravanthi — Wedding Ceremony') +
-  '&dates=20261213T050000Z/20261213T083000Z' +
+  '&dates=20261219T050000Z/20261219T083000Z' +
   '&details=' +
   encodeURIComponent(
     'Wedding of Chi. Ravinder Mudiraj & Chi. La.Sou. Sravanthi. Shubha Muhurtham: 10:30 AM (Sravana Nakshatram, Dhanussu Lagnam). Lunch follows the ceremony.'
@@ -28,7 +28,7 @@ export default function HeroSection() {
   const handleShare = async () => {
     const shareData = {
       title: 'Ravinder ❤️ Sravanthi — Wedding Invitation',
-      text: 'You are warmly invited to the wedding of Chi. Ravinder Mudiraj & Chi. La.Sou. Sravanthi on Sunday, 13 December 2026 (Muhurtham: 10:30 AM) at S.L.N. Function Hall, Palakurthy.',
+      text: 'You are warmly invited to the wedding of Chi. Ravinder Mudiraj & Chi. La.Sou. Sravanthi on Saturday, 19 December 2026 (Muhurtham: 10:30 AM) at S.L.N. Function Hall, Palakurthy.',
       url: window.location.href,
     }
 
@@ -142,7 +142,7 @@ export default function HeroSection() {
         >
           <span className="inline-flex items-center gap-2 text-sm sm:text-base font-medium text-[#F4E3B2]">
             <Calendar className="w-4 h-4 text-[#E6C36A]" />
-            Sunday, 13 December 2026
+            Saturday, 19 December 2026
           </span>
           <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-[#E6C36A]" />
           <span className="inline-flex items-center gap-2 text-sm sm:text-base font-medium text-[#F4E3B2]">

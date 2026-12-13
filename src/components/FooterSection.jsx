@@ -52,7 +52,7 @@ export default function FooterSection() {
         </h2>
 
         <p className="mt-3 font-heading text-sm sm:text-base uppercase tracking-[0.22em] text-[#F7D9DC]/90">
-          Sunday, 13 December 2026
+          Saturday, 19 December 2026
         </p>
 
         <p className="mt-2 text-xs sm:text-sm text-[#F4E3B2]/70">
